@@ -22,6 +22,7 @@ An AI receptionist for a car workshop. Customers call or chat, the agent finds a
 
 - Owned the frontend of the BCF / BIMcollab integration, including two-way sync with an external system
 - Built the mobile Document Management System in React Native, with offline sorting and large document sets
+- Delivered digital signatures and ticket locking, with access controlled by user permissions and subscription plan
 - Contributed to the frontend of the AI Agent Builder
 - Wrote Playwright end-to-end tests across the codebase
 - Set up an AI-assisted development workflow with Claude Code and MCP, connected to Jira, GitLab and Figma
