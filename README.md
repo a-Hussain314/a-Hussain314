@@ -26,7 +26,15 @@ An AI receptionist for a car workshop. Customers call or chat, the agent finds a
 - Wrote Playwright end-to-end tests across the codebase
 - Set up an AI-assisted development workflow with Claude Code and MCP, connected to Jira, GitLab and Figma
 
-Before that, I was a full stack developer at VA Computing and Urgent Solutions in Cairo.
+**VA Computing** (Nov 2020 – Jan 2022), full stack developer in Cairo:
+
+- Built responsive web apps with React, TypeScript, Next.js and Gatsby, using server-side rendering and static generation for speed and SEO
+- Built and maintained the Node.js and Express REST APIs behind the web and React Native apps
+
+**Urgent Solutions** (Apr 2020 – Nov 2020), full stack developer in Cairo:
+
+- Built e-commerce, job portal and location guide apps in React and Redux, with Node.js and Express backends
+- Created reusable, responsive UI components with Styled Components and Sass
 
 ## What I work with
 
